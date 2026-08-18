@@ -1,0 +1,43 @@
+/* Bon Vivant — script/regular accent (Signature Homes, About Us, Explore) */
+@font-face {
+  font-family: 'Bon Vivant';
+  src:
+    local('Bon Vivant Regular'),
+    local('BonVivant-Regular'),
+    url('/fonts/BonVivant-Regular.woff2') format('woff2'),
+    url('/fonts/BonVivant-Regular.woff') format('woff'),
+    url('/fonts/BonVivant-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bon Vivant Serif — section titles, hero body, Play */
+@font-face {
+  font-family: 'Bon Vivant Serif';
+  src:
+    local('Bon Vivant Serif Regular'),
+    local('BonVivantSerif-Regular'),
+    local('Bon Vivant Serif'),
+    local('BonVivantSerif'),
+    url('/fonts/BonVivantSerif.woff2') format('woff2'),
+    url('/fonts/BonVivantSerif.woff') format('woff'),
+    url('/fonts/BonVivantSerif.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bon Vivant Serif Bold — footer CTA */
+@font-face {
+  font-family: 'Bon Vivant Serif';
+  src:
+    local('Bon Vivant Serif Bold'),
+    local('BonVivantSerif-Bold'),
+    url('/fonts/BonVivantSerifBold.woff2') format('woff2'),
+    url('/fonts/BonVivantSerifBold.woff') format('woff'),
+    url('/fonts/BonVivantSerifBold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

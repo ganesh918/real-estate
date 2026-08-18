@@ -1,0 +1,30 @@
+:root {
+  --color-primary: #0D2038;
+  --color-secondary: #D0B580;
+  --color-dark: #0D1117;
+  --color-white: #FFFFFF;
+  --color-light-bg: #F9FBFF;
+  --color-overlay: rgba(13, 32, 56, 0.5);
+  --color-border-light: rgba(255, 255, 255, 0.3);
+  --color-border-faint: rgba(13, 17, 23, 0.05);
+  --color-text-muted: rgba(13, 17, 23, 0.5);
+  --color-footer-text: rgba(255, 255, 255, 0.8);
+  --color-footer-copy: rgba(255, 255, 255, 0.7);
+
+  --font-bon-vivant: 'Bon Vivant', cursive;
+  --font-bon-vivant-serif: 'Bon Vivant Serif', Georgia, serif;
+  --font-sans: 'Josefin Sans', 'Brandon Grotesque', sans-serif;
+  --font-body: 'Source Sans 3', 'Source Sans Pro', sans-serif;
+
+  --page-max-width: 1440px;
+  --page-width: 100%;
+  --content-width: min(1140px, 100%);
+  --content-padding: clamp(20px, 5vw, 150px);
+  --section-padding-y: clamp(60px, 10.42vw, 150px);
+  --section-gap: clamp(32px, 4.5vw, 70px);
+  --grid-gap: clamp(20px, 2.08vw, 30px);
+
+  --bp-tablet: 768px;
+  --bp-desktop: 1024px;
+  --bp-wide: 1440px;
+}

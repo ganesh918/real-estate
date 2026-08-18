@@ -1,0 +1,11 @@
+.cities {
+  padding: var(--section-gap) var(--content-padding);
+  width: 100%;
+  background: var(--color-light-bg);
+}
+
+.cities__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+}

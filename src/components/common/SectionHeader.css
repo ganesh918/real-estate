@@ -1,0 +1,27 @@
+.section-title {
+  margin: 0;
+  line-height: 0;
+}
+
+.section-title__image {
+  display: block;
+  width: clamp(calc(var(--heading-width) * 0.55), calc(var(--heading-width) / 1440 * 100vw), var(--heading-width));
+  height: auto;
+}
+
+.section-title--center .section-title__image {
+  margin: 0 auto;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.section-header__nav {
+  width: 160px;
+  height: 70px;
+  flex-shrink: 0;
+}

@@ -1,0 +1,21 @@
+import SectionHeader from '../common/SectionHeader';
+import CityCard from './CityCard';
+import { cities } from '../../data/cities';
+import { sectionHeadings } from '../../data/sectionHeadings';
+import './Cities.css';
+
+export default function Cities() {
+  return (
+    <section className="cities">
+      <SectionHeader
+        heading={sectionHeadings.cities}
+        navIcon="/icons/nav-arrows-cities.svg"
+      />
+      <div className="cities__grid">
+        {cities.map((city) => (
+          <CityCard key={city.id} city={city} />
+        ))}
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,97 @@
+/* Figma typography tokens */
+.text-bon-vivant-60 {
+  font-family: var(--font-bon-vivant);
+  font-weight: 400;
+  font-size: 60px;
+  letter-spacing: -0.0037em;
+}
+
+.text-bon-vivant-serif-40 {
+  font-family: var(--font-bon-vivant-serif);
+  font-weight: 400;
+  font-size: 40px;
+  letter-spacing: -0.0055em;
+}
+
+.text-bon-vivant-serif-40-bold {
+  font-family: var(--font-bon-vivant-serif);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 46px;
+}
+
+.text-sans-24-black {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: -0.0092em;
+}
+
+.text-sans-18-light {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.0122em;
+}
+
+.text-sans-18-light-28 {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.text-sans-16-light {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: -0.0137em;
+}
+
+.text-sans-16-black {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.text-sans-14-light {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: -0.0157em;
+}
+
+.text-sans-14-light-22 {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.text-sans-14-light-40 {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 40px;
+}
+
+.text-body-16 {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.0137em;
+}
+
+.text-body-14 {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: -0.0157em;
+}
