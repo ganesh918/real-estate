@@ -107,8 +107,8 @@
 .property-card__footer {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
+  flex-wrap: nowrap;
+  gap: 0;
 }
 
 .property-card__avatar {
@@ -127,14 +127,15 @@
   letter-spacing: -0.0122em;
   color: var(--color-dark);
   margin-left: 10px;
-  flex: 1;
-  min-width: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .property-card__actions {
   display: flex;
   gap: 5px;
   margin-left: auto;
+  flex-shrink: 0;
 }
 
 .property-card__actions button {

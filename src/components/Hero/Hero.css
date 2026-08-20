@@ -9,7 +9,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  width: 30.56%;
+  width: 30.556%;
   height: 100%;
   background: var(--color-primary);
   z-index: 1;
@@ -18,8 +18,8 @@
 .hero__image {
   position: absolute;
   top: 0;
-  left: 30.56%;
-  width: 69.44%;
+  left: 30.556%;
+  width: 69.444%;
   height: 100%;
   overflow: hidden;
 }
@@ -40,39 +40,38 @@
   max-width: none;
 }
 
+/* Figma: Signature Homes at (241,476), headline at (241,548) on 1440×850 */
 .hero__content {
   position: absolute;
-  left: 16.74%;
-  top: 56%;
+  inset: 0;
   z-index: 3;
+  pointer-events: none;
 }
 
-.hero__subtitle {
-  display: block;
-  width: clamp(220px, 23.47vw, 338px);
-  margin-bottom: clamp(4px, 0.56vw, 8px);
-}
-
-.hero__subtitle-image {
-  display: block;
-  width: 100%;
+.hero__signature {
+  position: absolute;
+  left: 16.736%;
+  top: 56%;
+  width: min(338px, 23.47vw);
   height: auto;
+  z-index: 1;
+  pointer-events: none;
 }
 
-.hero__title {
-  font-family: var(--font-bon-vivant-serif);
-  font-weight: 400;
-  font-size: clamp(28px, 4.17vw, 60px);
-  letter-spacing: -0.0037em;
-  line-height: 1.25;
-  color: var(--color-white);
-  max-width: 726px;
+.hero__headline {
+  position: absolute;
+  left: 16.736%;
+  top: 64.471%;
+  width: min(726px, 50.42vw);
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
 }
 
 .hero__slider {
   position: absolute;
-  left: 3.47%;
-  top: 57.4%;
+  left: 3.472%;
+  top: 57.412%;
   width: 24px;
   height: 210px;
   display: flex;

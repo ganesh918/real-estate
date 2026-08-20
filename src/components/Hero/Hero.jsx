@@ -20,20 +20,22 @@ export default function Hero() {
       </div>
 
       <div className="hero__content">
-        <h1 className="hero__title">
-          <span className="hero__subtitle">
-            <img
-              src="/images/signature-homes-text.svg"
-              alt="Signature Homes"
-              className="hero__subtitle-image"
-              width="338"
-              height="116"
-            />
-          </span>
-          All homes are for a lifetime.
-          <br />
-          This one is once in a lifetime.
-        </h1>
+        <img
+          src="/images/signature-homes-text.svg"
+          alt="Signature Homes"
+          className="hero__signature"
+          width={338}
+          height={116}
+          draggable={false}
+        />
+        <img
+          src="/images/hero-headline-text.svg"
+          alt="All homes are for a lifetime. This one is once in a lifetime."
+          className="hero__headline"
+          width={726}
+          height={150}
+          draggable={false}
+        />
       </div>
     </section>
   );
