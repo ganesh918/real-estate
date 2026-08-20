@@ -2,10 +2,12 @@ import { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 import AuthLayout from '../components/auth/AuthLayout';
 import { useAuth } from '../context/AuthContext';
+import { useToast } from '../context/ToastContext';
 import '../components/auth/AuthLayout.css';
 
 export default function ForgotPasswordPage() {
   const { requestPasswordReset, isAuthenticated } = useAuth();
+  const { showToast } = useToast();
   const navigate = useNavigate();
   const [email, setEmail] = useState('');
   const [error, setError] = useState('');
@@ -22,9 +24,11 @@ export default function ForgotPasswordPage() {
 
     try {
       const token = await requestPasswordReset(email);
+      showToast('Reset link generated. Continue to set your new password.', 'info');
       navigate(`/reset-password?token=${token}`, { replace: true });
     } catch (err) {
       setError(err.message);
+      showToast(err.message, 'error');
     } finally {
       setSubmitting(false);
     }

@@ -1,12 +1,14 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import AuthLayout from '../components/auth/AuthLayout';
 import PasswordInput from '../components/auth/PasswordInput';
 import { useAuth } from '../context/AuthContext';
+import { useToast } from '../context/ToastContext';
 import '../components/auth/AuthLayout.css';
 
 export default function LoginPage() {
   const { login, isAuthenticated } = useAuth();
+  const { showToast } = useToast();
   const navigate = useNavigate();
   const location = useLocation();
   const [email, setEmail] = useState('');
@@ -16,7 +18,13 @@ export default function LoginPage() {
   const [submitting, setSubmitting] = useState(false);
 
   const from = location.state?.from || '/';
-  const successMessage = location.state?.message;
+
+  useEffect(() => {
+    if (location.state?.message) {
+      showToast(location.state.message, 'success');
+      navigate(location.pathname, { replace: true, state: {} });
+    }
+  }, [location.state?.message, location.pathname, navigate, showToast]);
 
   if (isAuthenticated) {
     return <Navigate to={from} replace />;
@@ -30,14 +38,17 @@ export default function LoginPage() {
 
     try {
       await login(email, password);
+      showToast('Welcome back! You have signed in successfully.', 'success');
       navigate(from, { replace: true });
     } catch (err) {
       if (err.code === 'ACCOUNT_NOT_FOUND') {
         setNeedsSignup(true);
         setError('');
+        showToast("Don't have an account? Please sign up.", 'error');
       } else {
         setNeedsSignup(false);
         setError(err.message);
+        showToast(err.message, 'error');
       }
     } finally {
       setSubmitting(false);
@@ -53,7 +64,6 @@ export default function LoginPage() {
       alternateLabel="Create one"
     >
       <form className="auth-form" onSubmit={handleSubmit}>
-        {successMessage && <div className="auth-form__success">{successMessage}</div>}
         {needsSignup && (
           <div className="auth-form__error auth-form__error--signup">
             Don&apos;t have an account?{' '}

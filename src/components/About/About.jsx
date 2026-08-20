@@ -1,6 +1,6 @@
 import Button from '../common/Button';
-import { STAMP_LETTERS } from '../../data/footerLinks';
 import { sectionHeadings } from '../../data/sectionHeadings';
+import ExploreCityStamp from './ExploreCityStamp';
 import '../common/SectionHeader.css';
 import './About.css';
 
@@ -36,13 +36,7 @@ export default function About() {
         </div>
       </div>
 
-      <div className="about__stamp" aria-hidden="true">
-        {STAMP_LETTERS.map((letter, index) => (
-          <span key={index} className="stamp-letter">
-            {letter === ' ' ? '\u00A0' : letter}
-          </span>
-        ))}
-      </div>
+      <ExploreCityStamp />
     </section>
   );
 }

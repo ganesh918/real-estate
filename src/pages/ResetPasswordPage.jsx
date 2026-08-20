@@ -3,10 +3,12 @@ import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import AuthLayout from '../components/auth/AuthLayout';
 import PasswordInput from '../components/auth/PasswordInput';
 import { useAuth } from '../context/AuthContext';
+import { useToast } from '../context/ToastContext';
 import '../components/auth/AuthLayout.css';
 
 export default function ResetPasswordPage() {
   const { resetPassword, isAuthenticated } = useAuth();
+  const { showToast } = useToast();
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const token = searchParams.get('token') || '';
@@ -29,12 +31,16 @@ export default function ResetPasswordPage() {
     setError('');
 
     if (password.length < 6) {
-      setError('Password must be at least 6 characters.');
+      const message = 'Password must be at least 6 characters.';
+      setError(message);
+      showToast(message, 'error');
       return;
     }
 
     if (password !== confirmPassword) {
-      setError('Passwords do not match.');
+      const message = 'Passwords do not match.';
+      setError(message);
+      showToast(message, 'error');
       return;
     }
 
@@ -42,12 +48,11 @@ export default function ResetPasswordPage() {
 
     try {
       await resetPassword(token, password);
-      navigate('/login', {
-        replace: true,
-        state: { message: 'Password reset successfully. Please sign in with your new password.' },
-      });
+      showToast('Password reset successfully. Please sign in with your new password.', 'success');
+      navigate('/login', { replace: true });
     } catch (err) {
       setError(err.message);
+      showToast(err.message, 'error');
     } finally {
       setSubmitting(false);
     }

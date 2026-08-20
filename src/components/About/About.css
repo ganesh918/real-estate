@@ -110,30 +110,5 @@
   top: 103px;
   width: 207px;
   height: 207px;
-  border-radius: 50%;
+  pointer-events: none;
 }
-
-.about__stamp .stamp-letter {
-  font-family: var(--font-sans);
-  font-weight: 300;
-  font-size: 20px;
-  color: var(--color-primary);
-  position: absolute;
-}
-
-.about__stamp .stamp-letter:nth-child(1)  { top: 75%; left: 33%; }
-.about__stamp .stamp-letter:nth-child(2)  { top: 68%; left: 15%; }
-.about__stamp .stamp-letter:nth-child(3)  { top: 58%; left: 4%; }
-.about__stamp .stamp-letter:nth-child(4)  { top: 48%; left: 0; }
-.about__stamp .stamp-letter:nth-child(5)  { top: 27%; left: 1%; }
-.about__stamp .stamp-letter:nth-child(6)  { top: 10%; left: 12%; }
-.about__stamp .stamp-letter:nth-child(7)  { top: 1%; left: 29%; }
-.about__stamp .stamp-letter:nth-child(8)  { top: 0; left: 47%; }
-.about__stamp .stamp-letter:nth-child(9)  { top: 1%; left: 53%; }
-.about__stamp .stamp-letter:nth-child(10) { top: 8%; left: 63%; }
-.about__stamp .stamp-letter:nth-child(11) { top: 26%; left: 73%; }
-.about__stamp .stamp-letter:nth-child(12) { top: 43%; left: 77%; }
-.about__stamp .stamp-letter:nth-child(13) { top: 51%; left: 75%; }
-.about__stamp .stamp-letter:nth-child(14) { top: 63%; left: 71%; }
-.about__stamp .stamp-letter:nth-child(15) { top: 69%; left: 63%; }
-.about__stamp .stamp-letter:nth-child(16) { top: 75%; left: 52%; }

@@ -8,6 +8,11 @@
 
   .header__menu {
     padding-left: var(--content-padding);
+    padding-right: 12px;
+  }
+
+  .header__dropdown {
+    left: var(--content-padding);
   }
 
   .header__hide-tablet {
@@ -20,8 +25,8 @@
     font-size: 14px;
   }
 
-  .header__actions {
-    padding: 0 16px 0 20px;
+  .header__search {
+    width: 64px;
   }
 
   .hero {
@@ -202,10 +207,19 @@
     height: 70px;
   }
 
+  .header__menu-wrap {
+    height: 70px;
+  }
+
   .header__menu {
     padding-left: 20px;
+    padding-right: 12px;
     height: 70px;
     gap: 10px;
+  }
+
+  .header__dropdown {
+    left: 20px;
   }
 
   .header__menu span {
@@ -229,18 +243,9 @@
     height: 70px;
   }
 
-  .header__actions {
-    padding: 0 16px 0 20px;
-    gap: 12px;
-  }
-
-  .header__actions-divider {
-    height: 40px;
-  }
-
-  .header__icon-btn {
-    width: 40px;
-    height: 40px;
+  .header__search {
+    width: 56px;
+    height: 70px;
   }
 
   .hero {

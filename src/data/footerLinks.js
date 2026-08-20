@@ -16,5 +16,3 @@ export const footerLinks = [
     links: ['Contact Us', 'Pricing', 'Submission', 'Pricing'],
   },
 ];
-
-export const STAMP_LETTERS = 'EXPLORE THE CITY'.split('');

@@ -3,10 +3,12 @@ import { Navigate, useNavigate } from 'react-router-dom';
 import AuthLayout from '../components/auth/AuthLayout';
 import PasswordInput from '../components/auth/PasswordInput';
 import { useAuth } from '../context/AuthContext';
+import { useToast } from '../context/ToastContext';
 import '../components/auth/AuthLayout.css';
 
 export default function SignupPage() {
   const { signup, isAuthenticated } = useAuth();
+  const { showToast } = useToast();
   const navigate = useNavigate();
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -24,12 +26,16 @@ export default function SignupPage() {
     setError('');
 
     if (password.length < 6) {
-      setError('Password must be at least 6 characters.');
+      const message = 'Password must be at least 6 characters.';
+      setError(message);
+      showToast(message, 'error');
       return;
     }
 
     if (password !== confirmPassword) {
-      setError('Passwords do not match.');
+      const message = 'Passwords do not match.';
+      setError(message);
+      showToast(message, 'error');
       return;
     }
 
@@ -37,9 +43,11 @@ export default function SignupPage() {
 
     try {
       await signup(name, email, password);
+      showToast('Account created successfully. Welcome to Signature Homes!', 'success');
       navigate('/', { replace: true });
     } catch (err) {
       setError(err.message);
+      showToast(err.message, 'error');
     } finally {
       setSubmitting(false);
     }
