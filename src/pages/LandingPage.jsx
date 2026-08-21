@@ -11,31 +11,31 @@ import '../App.css';
 
 export default function LandingPage() {
   return (
-    <div className="page page-enter">
+    <>
       <Hero />
       <div className="light-sections">
-        <AnimatedSection animation="fade-up">
+        <AnimatedSection animation="blur-up">
           <SearchBar />
         </AnimatedSection>
-        <AnimatedSection animation="fade-up" delay={100}>
+        <AnimatedSection animation="fade-up" delay={80}>
           <About />
         </AnimatedSection>
-        <AnimatedSection animation="fade-up" delay={100}>
+        <AnimatedSection animation="fade-up" delay={80}>
           <Cities />
         </AnimatedSection>
-        <AnimatedSection animation="fade-up" delay={100}>
+        <AnimatedSection animation="fade-up" delay={80}>
           <Properties />
         </AnimatedSection>
-        <AnimatedSection animation="fade-up" delay={100}>
+        <AnimatedSection animation="fade-up" delay={80}>
           <Agents />
         </AnimatedSection>
-        <AnimatedSection animation="fade-up" delay={100}>
+        <AnimatedSection animation="fade-up" delay={80}>
           <Testimonials />
         </AnimatedSection>
       </div>
       <AnimatedSection animation="fade-up">
         <Footer />
       </AnimatedSection>
-    </div>
+    </>
   );
 }

@@ -13,7 +13,7 @@ export default function DashboardPage() {
   ];
 
   return (
-    <div className="dashboard page-enter">
+    <div className="dashboard">
       <header className="dashboard__header">
         <Link to="/" className="dashboard__logo">
           <img src="/icons/logo.svg" alt="Signature Homes" />

@@ -1,3 +1,4 @@
+import AnimatedGrid from '../common/AnimatedGrid';
 import SectionHeader from '../common/SectionHeader';
 import CityCard from './CityCard';
 import { cities } from '../../data/cities';
@@ -11,11 +12,11 @@ export default function Cities() {
         heading={sectionHeadings.cities}
         navIcon="/icons/nav-arrows-cities.svg"
       />
-      <div className="cities__grid">
+      <AnimatedGrid className="cities__grid" animation="fade-up">
         {cities.map((city) => (
           <CityCard key={city.id} city={city} />
         ))}
-      </div>
+      </AnimatedGrid>
     </section>
   );
 }

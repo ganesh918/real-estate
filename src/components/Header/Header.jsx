@@ -4,7 +4,7 @@ import { useAuth } from '../../context/AuthContext';
 import { useToast } from '../../context/ToastContext';
 import './Header.css';
 
-export default function Header() {
+export default function Header({ className = '' }) {
   const { isAuthenticated, logout } = useAuth();
   const { showToast } = useToast();
   const navigate = useNavigate();
@@ -41,12 +41,12 @@ export default function Header() {
   };
 
   return (
-    <header className="header">
+    <header className={`header ${className}`.trim()}>
       <div className="header__inner">
         <div className="header__menu-wrap" ref={menuRef}>
           <button
             type="button"
-            className={`header__menu hover-fade ${menuOpen ? 'header__menu--open' : ''}`}
+            className={`header__menu hover-fade tap-scale ${menuOpen ? 'header__menu--open' : ''}`}
             onClick={toggleMenu}
             aria-expanded={menuOpen}
             aria-haspopup="true"
@@ -74,7 +74,7 @@ export default function Header() {
 
           <button
             type="button"
-            className="header__search"
+            className="header__search tap-scale"
             onClick={handleSearch}
             aria-label="Search"
           >

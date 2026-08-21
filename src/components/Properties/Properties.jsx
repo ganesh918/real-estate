@@ -1,3 +1,4 @@
+import AnimatedGrid from '../common/AnimatedGrid';
 import SectionHeader from '../common/SectionHeader';
 import PropertyCard from './PropertyCard';
 import { properties } from '../../data/properties';
@@ -11,11 +12,11 @@ export default function Properties() {
         heading={sectionHeadings.latestProperty}
         navIcon="/icons/nav-arrows-property.svg"
       />
-      <div className="properties__grid">
+      <AnimatedGrid className="properties__grid" animation="scale">
         {properties.map((property) => (
           <PropertyCard key={property.id} property={property} />
         ))}
-      </div>
+      </AnimatedGrid>
     </section>
   );
 }

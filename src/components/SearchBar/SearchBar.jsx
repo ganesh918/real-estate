@@ -1,12 +1,15 @@
 import { Fragment } from 'react';
+import useStaggerReveal from '../../hooks/useStaggerReveal';
 import { searchFields } from '../../data/searchFields';
 import './SearchBar.css';
 
 export default function SearchBar() {
+  const fieldsRef = useStaggerReveal();
+
   return (
     <section className="search-section">
       <div className="search-bar">
-        <div className="search-bar__fields">
+        <div ref={fieldsRef} className="search-bar__fields stagger-grid">
           {searchFields.map((field, index) => (
             <Fragment key={field.id}>
               {index > 0 && <div className="search-field__divider" />}
@@ -22,7 +25,7 @@ export default function SearchBar() {
             </Fragment>
           ))}
         </div>
-        <button className="search-bar__btn" type="button">
+        <button className="search-bar__btn tap-scale" type="button">
           <img src="/icons/search-btn-icon.svg" alt="" width="24" height="24" />
           Search
         </button>

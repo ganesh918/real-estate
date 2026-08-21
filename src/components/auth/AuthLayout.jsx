@@ -3,7 +3,7 @@ import './AuthLayout.css';
 
 export default function AuthLayout({ children, title, subtitle, alternateText, alternateLink, alternateLabel }) {
   return (
-    <div className="auth-page page-enter">
+    <div className="auth-page">
       <div className="auth-page__bg">
         <div className="auth-page__bg-panel auth-page__bg-panel--left" />
         <div className="auth-page__bg-panel auth-page__bg-panel--right">

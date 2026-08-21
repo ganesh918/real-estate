@@ -1,3 +1,4 @@
+import AnimatedGrid from '../common/AnimatedGrid';
 import SectionHeader from '../common/SectionHeader';
 import AgentCard from './AgentCard';
 import { agents } from '../../data/agents';
@@ -8,11 +9,11 @@ export default function Agents() {
   return (
     <section className="agents">
       <SectionHeader heading={sectionHeadings.ourAgents} showNav={false} />
-      <div className="agents__grid">
+      <AnimatedGrid className="agents__grid" animation="fade-left">
         {agents.map((agent) => (
           <AgentCard key={agent.id} agent={agent} />
         ))}
-      </div>
+      </AnimatedGrid>
     </section>
   );
 }
